@@ -1,0 +1,18 @@
+{
+  "name": "iharisimran-skills",
+  "owner": {
+    "name": "IHarisImran"
+  },
+  "metadata": {
+    "description": "Practical skills for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "windows-pc-cleanup",
+      "description": "Guided Windows cleanup and speed-up that asks before every change",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/windows-pc-cleanup"]
+    }
+  ]
+}

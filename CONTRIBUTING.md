@@ -35,12 +35,6 @@
 
 5. Add a row to the skills table in [README.md](README.md).
 
-6. Commit the skill, then build its download file and commit that too. Repeat this whenever the skill changes:
-
-   ```bash
-   git -c core.autocrlf=false archive --format=zip -o downloads/<skill-name>.zip HEAD:skills <skill-name>
-   ```
-
 ## Before you commit
 
 - Check the plugin list from the repository root:

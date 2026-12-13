@@ -20,9 +20,14 @@ You need a Windows PC and a paid Claude plan (Pro, Max, Ultra, Team or Enterpris
 
 **1. Get the Claude app.** Download it from [claude.com/download](https://claude.com/download), install it and sign in.
 
-**2. Download the skill.** Click [windows-pc-cleanup.zip](https://github.com/IHarisImran/claude-skills/raw/main/downloads/windows-pc-cleanup.zip). Keep it as a ZIP file; don't unpack it.
+**2. Download the skill.**
 
-**3. Add the skill to Claude.** Look at the sidebar in the Claude app and follow the row that matches:
+1. At the top of [this page](https://github.com/IHarisImran/claude-skills), click the green **Code** button, then **Download ZIP**.
+2. In your Downloads folder, right-click the file and choose **Extract All**.
+3. Open the extracted `claude-skills-main` folder. If there is another folder with the same name inside, open that too. Then open `skills`.
+4. Right-click the `windows-pc-cleanup` folder and choose **Compress to** > **ZIP File** (on some versions, **Compress to ZIP file**). This makes `windows-pc-cleanup.zip`, the file you need in the next step.
+
+**3. Add the skill to Claude.** Use the `windows-pc-cleanup.zip` you just made, not the first ZIP you downloaded. Look at the sidebar in the Claude app and follow the row that matches:
 
 | You see | Do this |
 | --- | --- |
@@ -99,7 +104,6 @@ skills/<skill-name>/
 ├── SKILL.md                      Instructions for Claude
 ├── README.md                     Guide for people
 └── scripts/                      Helper scripts, if any
-downloads/<skill-name>.zip        Ready-made file for the easy install
 ```
 
 ## Contributing

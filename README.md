@@ -47,12 +47,10 @@ Choose one method. The examples use `windows-pc-cleanup`; replace it with the na
 
 This method needs no commands. It requires the [Claude desktop app](https://claude.com/download) and a plan that includes the Code tab (Pro, Max, Ultra, Team or Enterprise).
 
-1. On the [repository page](https://github.com/IHarisImran/claude-skills), click **Code** > **Download ZIP**.
-2. Right-click the downloaded file, choose **Extract All**, and open the `skills` folder inside the extracted files.
-3. Right-click the `windows-pc-cleanup` folder and choose **Compress to** > **ZIP File**. Some Windows versions show **Compress to ZIP file** instead.
-4. In the Claude app, upload the ZIP file you just created. The menu depends on your app version:
-   - **Plugins** > **Add** > **Upload plugin**
-   - **Customize** > **Skills** > **+** > **Create skill** > **Upload a skill**
+1. In the sidebar, click **Customize** or **Plugins**. If you see a **Plugins** tab, open it.
+2. Click **Add** > **Add marketplace**, then choose to add from a repository.
+3. Enter `IHarisImran/claude-skills` and confirm.
+4. Find `windows-pc-cleanup` in the list and click **Add**.
 5. Open the **Code** tab, select the first entry under **Local**, and choose a folder to work in. An empty folder is fine.
 
 ### Manual
@@ -75,8 +73,8 @@ My PC is slow and the C drive is full. Help me clean it up.
 
 Or run a skill by name:
 
-- Installed from the marketplace: `/windows-pc-cleanup:windows-pc-cleanup`
-- Installed through Claude Desktop or manually: `/windows-pc-cleanup`
+- Installed through Claude Code or Claude Desktop: `/windows-pc-cleanup:windows-pc-cleanup`
+- Installed manually: `/windows-pc-cleanup`
 
 ## What's Inside
 
@@ -94,7 +92,8 @@ Or run a skill by name:
 ## Troubleshooting
 
 - **The skill does not appear:** start a new session, or run `/reload-skills` in Claude Code.
-- **The upload option is missing in Claude Desktop:** turn on **Code execution and file creation** under **Settings** > **Capabilities**. Some versions call it **Create and edit files**. On a Team or Enterprise plan, an owner may need to allow it.
+- **Add marketplace is missing or refused in Claude Desktop:** on a Team or Enterprise plan, an owner controls which marketplaces you can add.
+- **Uploading the GitHub ZIP fails with "SKILL.md file must be in the top-level folder":** that ZIP holds the whole repository. Add the repository as shown in [Claude Desktop](#claude-desktop), or extract it and compress only the `skills/windows-pc-cleanup` folder.
 - **Something else:** [open an issue](https://github.com/IHarisImran/claude-skills/issues).
 
 ## Contributing
@@ -107,7 +106,8 @@ Or run a skill by name:
 ## Updating
 
 - **Claude Code:** run `/plugin`, open the **Marketplaces** tab, select `iharisimran-skills` and choose **Update marketplace**. You can turn on auto-update in the same menu.
-- **Claude Desktop or manual:** download the skill again and repeat the installation steps.
+- **Claude Desktop:** on the plugins page, select **Check for updates** for the marketplace.
+- **Manual:** run `git pull` in the cloned repository, then copy the skill folder again.
 
 ## License
 

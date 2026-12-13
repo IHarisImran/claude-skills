@@ -33,7 +33,7 @@
    }
    ```
 
-5. Add a row to the skills table in [README.md](README.md).
+5. Add the skill to "What's Inside" in [README.md](README.md).
 
 ## Before you commit
 

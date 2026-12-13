@@ -36,7 +36,7 @@ These are instructions, not a technical lock. Read each request before you appro
 
 ## Usage
 
-Install it with the [easy steps](https://github.com/IHarisImran/claude-skills#easy-install-no-commands) or the [developer steps](https://github.com/IHarisImran/claude-skills#as-a-plugin), then ask:
+Install it with the [installation steps](https://github.com/IHarisImran/claude-skills#installation), then ask:
 
 > My PC is slow and the C drive is full. Help me clean it up.
 

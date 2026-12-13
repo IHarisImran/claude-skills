@@ -30,12 +30,13 @@ These are instructions, not a technical lock. Read each request before you appro
 ## Requirements
 
 - Windows 11 with Windows PowerShell 5.1, which is included. Windows 10 has not been tested.
-- Claude Code running on the PC you want to clean.
+- Claude Code on the PC you want to clean, either in the Claude desktop app (**Code** tab, **Local** session) or in a terminal. The Claude website and phone app can't clean your PC.
+- A paid Claude plan for the Code tab.
 - An administrator account for some steps.
 
 ## Usage
 
-Install it with the steps in the [main README](../../README.md#installation), then ask:
+Install it with the [easy steps](https://github.com/IHarisImran/claude-skills#easy-install-no-commands) or the [developer steps](https://github.com/IHarisImran/claude-skills#as-a-plugin), then ask:
 
 > My PC is slow and the C drive is full. Help me clean it up.
 

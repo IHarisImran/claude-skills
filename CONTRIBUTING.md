@@ -15,7 +15,7 @@
    Instructions for Claude.
    ```
 
-   The folder name and `name` must match. Claude decides when to use the skill from `description`, so include the words people would use to ask for it.
+   The folder name and `name` must match. Claude decides when to use the skill from `description`, so include the words people would use to ask for it. Keep it to 200 characters or fewer, and use no other header fields than `name` and `description` unless you need them: Claude's skill upload rejects some.
 
 2. Put helper scripts in `scripts/` and longer reference material in `references/`, and say in `SKILL.md` when to use them.
 
@@ -34,6 +34,12 @@
    ```
 
 5. Add a row to the skills table in [README.md](README.md).
+
+6. Commit the skill, then build its download file and commit that too. Repeat this whenever the skill changes:
+
+   ```bash
+   git -c core.autocrlf=false archive --format=zip -o downloads/<skill-name>.zip HEAD:skills <skill-name>
+   ```
 
 ## Before you commit
 

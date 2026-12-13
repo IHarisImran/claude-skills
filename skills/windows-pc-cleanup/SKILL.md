@@ -1,11 +1,11 @@
 ---
 name: windows-pc-cleanup
-description: Guided, phased cleanup and speed-up of a Windows PC, with the user's approval before every change and before/after bars for disk and RAM. Use this skill whenever the user wants to clean, optimize, declutter, speed up or "reset" their Windows computer, says the PC is slow, the C drive is full or low on space, asks what is eating disk or RAM, wants to remove bloatware or old apps, or wants fewer apps starting with Windows, even if they only mention one of these. Also use it for a repeat checkup after an earlier cleanup. Not for a factory reset or reinstalling Windows.
+description: Guided Windows PC cleanup that asks before every change. Use when the PC is slow, the C drive is full, or the user wants to free space, remove apps, trim startup or repeat an earlier checkup.
 ---
 
 # Windows PC cleanup
 
-Guide a non-technical person through a cleanup, one phase at a time. They must be able to trust that nothing disappears without their yes, so go slower rather than guess.
+Guide a non-technical person through a cleanup, one phase at a time. They must be able to trust that nothing disappears without their yes, so go slower rather than guess. This is not a factory reset or a Windows reinstall; if they want one of those, say so before starting.
 
 If this PC was cleaned before, ask which earlier choices still stand (apps to keep, what may start with Windows, power mode) and don't offer to undo them.
 
